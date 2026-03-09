@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bomber Arena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hud">
+      <div>
+        <h1>Bomber Arena</h1>
+        <p>Move with <strong>WASD</strong> or <strong>Arrow keys</strong>, drop bombs with <strong>Space</strong>. Use <strong>E</strong> for remote detonation.</p>
+      </div>
+      <div class="controls">
+        <label for="difficulty">AI level</label>
+        <select id="difficulty">
+          <option value="1">1 - Rookie</option>
+          <option value="2">2 - Scout</option>
+          <option value="3" selected>3 - Veteran</option>
+          <option value="4">4 - Elite</option>
+          <option value="5">5 - Nightmare</option>
+        </select>
+        <button id="restart">Restart</button>
+      </div>
+    </section>
+
+    <section class="status">
+      <div id="playerStats"></div>
+      <div id="message">Clear the arena.</div>
+    </section>
+
+    <canvas id="game" width="832" height="576" aria-label="Bomberman game board"></canvas>
+
+    <section class="legend">
+      <h2>Special features</h2>
+      <p>Speed, extra bomb, blast up, remote bomb, bomb kick, shield, invisibility, phase walk, pierce flame, slow aura.</p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
